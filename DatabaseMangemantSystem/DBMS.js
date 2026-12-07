@@ -50,7 +50,7 @@
  *
  * 2. Network model: A Network Database Model is a database model where data is organized using records and links. It allows one record to have multiple parent and child relationships.
  * 
- * 2.0 Advantage : (1. Supports complex relationships. 2. More flexible than the hierarchical model. 3. Supports many-to-many relationships.)
+ * 2.0 Advantages : (1. Supports complex relationships. 2. More flexible than the hierarchical model. 3. Supports many-to-many relationships.)
  *
  * 2.0 Disadvantages: (1. More complicated structure.2. Difficult to design and maintain. 3. Requires knowledge of relationships and navigation paths)
  *
@@ -64,25 +64,23 @@
  *
  * 4. Documnet model  : A Document Database is a type of NoSQL database that stores data in document formats, usually JSON-like structures
  *
- * 4.0 Advantage : (1. Flexible data structure. 2. Supports nested objects and arrays. 3. Easy to work with JSON-like data. 4. Suitable for applications with changing data structures.)
+ * 4.0 Advantages : (1. Flexible data structure. 2. Supports nested objects and arrays. 3. Easy to work with JSON-like data. 4. Suitable for applications with changing data structures.)
  * 4.0 Disadvantages : (1. Data duplication may occur. 2. Complex relationships can be harder to manage. 3. Maintaining consistency across duplicated documents requires care)
  *
  *
  * 5. Key-value model  : A Key-Value Database is a type of NoSQL database that stores data as pairs of keys and values
  *
- * 5.0 Advantages:(
+ * 5.0 Advantages: (
   - Very fast data retrieval by key.  
   - Simple data structure. 
   - Suitable for caching and session managemen )
  *
- * 5.0 Disadvantages:(
+ * 5.0 Disadvantages: (
 - Limited querying by value or complex conditions.
 - Relationships are not naturally supported.
 - Not suitable for every type of application )
  * 
- * 
- * 
- * 6.Graph Dtabase model :   A Graph Database stores data as nodes and edges. Nodes represent entities, and edges represent relationships between those entities
+ * 6. Graph Dtabase model :   A Graph Database stores data as nodes and edges. Nodes represent entities, and edges represent relationships between those entities
  * 
  * 6.0 Advantages: (
 - Excellent for highly connected data.
@@ -122,7 +120,7 @@
  *
  * 2. Row (Tuple or Record) : A row is a horizontal collection of related values that represents a single record in a table
  *
- * 3.  Cell (Field Value): A cell is the intersection of a row and a column. It contains a single data value.
+ * 3. Cell (Field Value): A cell is the intersection of a row and a column. It contains a single data value.
  *
  * 4. Attribute : An attribute is a property or characteristic of an entity that we want to store in a database.
  * 
@@ -130,10 +128,7 @@
  *
  * 6. Primary Key (PK): (A Primary Key is a column or combination of columns that uniquely identifies each row in a table.)
  * 
- * 
  * 7.  Foreign Key (FK) : A Foreign Key is a column or combination of columns that references a primary key or another unique key in another table (or the same table).
- * 
- * 
  * 
  * 8. NULL Value : NULL represents a missing, unknown, or unavailable value in a database
  * 
@@ -144,5 +139,82 @@
  * 
  */
 
+// --- Keys in database ---
+
+/**  Keys : A Key in a database is an attribute (column) or a combination of attributes used to identify records uniquely or establish relationships between table
+ *
+ * 1. Super key : A Super Key is an attribute or a combination of attributes that can uniquely identify each record in a table. (user_id, user_id + Name, name + email)
+ *
+ * 2. Candidate key : A Candidate Key is a minimal Super Key that uniquely identifies each record in a table (Minimal super key)
+ *
+ * 3. Primary key : A Primary Key is a Candidate Key selected to uniquely identify each record in a table.
+ * 3.0 (1. It must contain unique values. 2. It cannot contain NULL values. 3. A table can have only one Primary Key constraint. 4. It can consist of one or multiple columns.)
+ *
+ * 4. Alternate key : An Alternate Key is a Candidate Key that is not selected as the Primary Key.
+ * 3.0 (1. Alternate Keys are also Candidate Keys. 2. They are unique. 3.They are not selected as the Primary Key.)
+ *
+ * 5. Composite Key : A Composite Key is a key that consists of two or more columns combined to uniquely identify a record in a table.
+ * 5.0 (Contains two or more columns. 2.The combination must uniquely identify a record.
+Individual columns do not need to be unique.)
+ *
+ * 6. Simple key : A Simple Key is a key that consists of only one attribute or column to identify a record uniquely.
+ *
+ * 7. Foreign key : A Foreign Key is an attribute or combination of attributes in one table that references a Candidate Key (commonly the Primary Key) in another table.
+ * 
+ * 7.0 Important points : (
+ 1.A Foreign Key establishes relationships between tables.
+ 2. It helps maintain referential integrity.
+ 3. A Foreign Key can contain duplicate values. 
+ 4. A Foreign Key can contain NULL values unless restricted by NOT NULL.
+ 5. A table can have multiple Foreign Keys.)
+ * 
+ * 
+ * 
+ */
+
+//  ---- The databse design process , step by step --
+
+// SDLC --> Software development life cycle
+
+//  Life cycle process( Planning --> Analysis --> System Design --> Building --> Testing --> Deployment )
+
+/**  Software development life cycle
+ * 
+ * Analysis -->  Competitor, Better Offer, Risk, PRD
+ * System design --> Frontend , Backend,
+ * Building --> Code and Product
+ * Testing -->
+ * Deployment -->
+ *
+ */
+
+/** 4 step to database design
+ * 
+ * 1. Determining Entities
+ * 2. Determaining Attributes
+ * 3. Relationships among entities
+ * 4. Resolveing many-to-many 
+ * 
+ *  */ 
+
+// Relationship Cardinality : 
 
 
+/** Relationship Cardinality 
+ * 
+ * 1. One-to-one
+ * 2. One-to-many
+ * 3. Many-to-one
+ * 4. Many-to-many
+ * 
+ * 
+ */
+
+
+// Relationship Cardinality  signs : 
+
+
+// Entity Relationship diagram :
+
+
+// ER diagram : 
