@@ -174,47 +174,80 @@ Individual columns do not need to be unique.)
 
 //  ---- The databse design process , step by step --
 
-// SDLC --> Software development life cycle
+// SDLC --> (Software development life cycle):SDLC (Software Development Life Cycle) is a systematic process used to plan, design, develop, test, deploy, and maintain software applications.
 
-//  Life cycle process( Planning --> Analysis --> System Design --> Building --> Testing --> Deployment )
+//  Life cycle process( Planning --> Analysis --> System Design --> Building --> Testing --> Deployment --> Maintenance)
 
-/**  Software development life cycle
- * 
- * Analysis -->  Competitor, Better Offer, Risk, PRD
- * System design --> Frontend , Backend,
- * Building --> Code and Product
- * Testing -->
- * Deployment -->
+/** Phases of SDLC
+ * 1. Planning : Decide the project goals, scope, budget, resources, and timeline.
+ *
+ * 2. Requirement Analysis : Collect and understand what users and stakeholders need from the software.
+ *
+ * 3. System Design : Design the system architecture, database, UI, and overall structure.
+ *
+ * 4. Development : Developers write code and build the application.
+ *
+ * 5. Testing : Test the application to identify bugs and verify that requirements are met.
+ *
+ * 6. Deployment : Release the application to the production environment for users.
+ *
+ * 7. Maintenance : Fix bugs, improve performance, add features, and update the application
  *
  */
 
-/** 4 step to database design
- * 
+// ---   Database design process --
+
+// database design : Database Design is the process of organizing data, defining tables, columns, relationships, and constraints to create an efficient and reliable database.
+
+/** Database design workflow:
+ * 1. Requirement Collection and Analysis : Understand what data the application needs and what users expect.
+ *
+ * 2. Conceptual Database Design : Identify entities, attributes, and relationships. Create an ER Diagram.
+ *
+ * 3. Logical Database Design : Convert the conceptual design into tables, columns, Primary Keys, and Foreign Keys.
+ *
+ * 4. Normalization : Organize tables to reduce unnecessary data duplication and prevent modification anomalies.
+ *
+ * 5. Physical Database Design : Decide how the database will be implemented in a particular DBMS, including data types, indexes, and storage-related decisions.
+ *
+ * 6. Implementation and Maintenance : Create tables, define constraints, insert data, test the database, and maintain
+ *
+ */
+
+/**
+ * 4 step to database design
+ *
  * 1. Determining Entities
  * 2. Determaining Attributes
  * 3. Relationships among entities
- * 4. Resolveing many-to-many 
- * 
- *  */ 
+ * 4. Resolveing many-to-many
+ *
+ *  */
 
-// Relationship Cardinality : 
+/**
+ * 1. Entity : An Entity is a real-world object, person, place, or thing about which we want to store information in a database.
+ * 
+ * 2. Attribute : An Attribute is a property or characteristic of an entity
+ * 
+ * 3. Relationship: A Relationship describes how two or more entities are associated with each other.
+ * 
+ * /
+
+// Relationship Cardinality : Cardinality describes the number of instances of one entity that can be associated with instances of another entity through a relationship
 
 
-/** Relationship Cardinality 
- * 
- * 1. One-to-one
- * 2. One-to-many
- * 3. Many-to-one
- * 4. Many-to-many
- * 
- * 
+/** Relationship Cardinality
+ *
+ * 1. One-to-one : A One-to-One Relationship occurs when one record in the first table is associated with at most one record in the second table, and vice versa.
+ * 2. One-to-many : A One-to-Many Relationship occurs when one record in the first table can be associated with multiple records in the second table, but each record in the second table is associated with only one record in the first table.
+ * 3. Many-to-one : 
+ * 4. Many-to-many : A Many-to-Many Relationship occurs when multiple records in the first table can be associated with multiple records in the second table. 
+ *
+ *
  */
 
+// Relationship Cardinality  signs :
 
-// Relationship Cardinality  signs : 
+// Entity Relationship diagram : An Entity Relationship Diagram (ERD) is a visual representation of entities, their attributes, and the relationships between those entities in a database.
 
-
-// Entity Relationship diagram :
-
-
-// ER diagram : 
+ 
